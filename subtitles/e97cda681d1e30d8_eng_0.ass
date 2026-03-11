@@ -1,0 +1,353 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.88,0:00:03.62,Default,,0,0,0,,>> ♪ I USED TO GO
+Dialogue: 0,0:00:03.71,0:00:04.29,Default,,0,0,0,,TO A HUMAN SCHOOL
+Dialogue: 0,0:00:04.38,0:00:05.50,Default,,0,0,0,,WHERE EVERYONE WAS THE SAME
+Dialogue: 0,0:00:05.59,0:00:06.77,Default,,0,0,0,,NOW I GO TO AN ANIMAL SCHOOL
+Dialogue: 0,0:00:06.87,0:00:08.28,Default,,0,0,0,,'CAUSE LION'S MY LAST NAME
+Dialogue: 0,0:00:08.38,0:00:09.63,Default,,0,0,0,,MY GYM PARTNER'S
+Dialogue: 0,0:00:09.72,0:00:10.36,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:10.45,0:00:11.12,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:11.22,0:00:12.21,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:12.31,0:00:12.95,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:13.04,0:00:13.78,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:13.87,0:00:14.61,Default,,0,0,0,,>> ♪ BULL SHARK, PORCUPINE
+Dialogue: 0,0:00:14.71,0:00:15.22,Default,,0,0,0,,I DON'T KNOW WHAT
+Dialogue: 0,0:00:15.31,0:00:15.79,Default,,0,0,0,,GOING TO THIS SCHOOL'S
+Dialogue: 0,0:00:15.89,0:00:16.53,Default,,0,0,0,,A PAIN IN THE-- ♪
+Dialogue: 0,0:00:16.62,0:00:17.36,Default,,0,0,0,,>> ADAM!
+Dialogue: 0,0:00:17.46,0:00:18.45,Default,,0,0,0,,>> WHAT? I WAS GONNA SAY "NECK."
+Dialogue: 0,0:00:18.54,0:00:19.53,Default,,0,0,0,,>> OH. THAT'S OK, THEN.
+Dialogue: 0,0:00:19.63,0:00:20.46,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:20.56,0:00:21.20,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:21.29,0:00:22.03,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:22.12,0:00:23.14,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:23.24,0:00:23.88,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:23.98,0:00:24.65,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:24.74,0:00:25.89,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:25.99,0:00:26.63,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:26.73,0:00:27.47,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:27.56,0:00:28.65,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:28.74,0:00:30.18,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:50.80,0:00:51.54,Default,,0,0,0,,>> HEY, ADAM, WHY ARE YOU
+Dialogue: 0,0:00:51.63,0:00:52.91,Default,,0,0,0,,POURING BAKING SODA INTO THIS
+Dialogue: 0,0:00:53.00,0:00:53.80,Default,,0,0,0,,TOILET?
+Dialogue: 0,0:00:53.90,0:00:54.73,Default,,0,0,0,,>> IT'S MY PROJECT FOR THE
+Dialogue: 0,0:00:54.83,0:00:55.89,Default,,0,0,0,,SCHOOL SCIENCE FAIR.
+Dialogue: 0,0:00:55.98,0:00:56.94,Default,,0,0,0,,>> WOW!
+Dialogue: 0,0:00:57.03,0:00:58.85,Default,,0,0,0,,A TOILET IS A GREAT SCIENCE
+Dialogue: 0,0:00:58.95,0:00:59.56,Default,,0,0,0,,PROJECT.
+Dialogue: 0,0:00:59.65,0:01:01.03,Default,,0,0,0,,>> IT'S NOT A TOILET, JAKE.
+Dialogue: 0,0:01:01.12,0:01:02.24,Default,,0,0,0,,IT'S A SCALE MODEL OF MOUNT
+Dialogue: 0,0:01:02.34,0:01:03.91,Default,,0,0,0,,COMMODIOUS, THE WORLD'S LARGEST
+Dialogue: 0,0:01:04.00,0:01:05.34,Default,,0,0,0,,ARCTIC VOLCANO.
+Dialogue: 0,0:01:05.44,0:01:06.27,Default,,0,0,0,,FIRST I PACK IT WITH BAKING
+Dialogue: 0,0:01:06.37,0:01:07.11,Default,,0,0,0,,SODA.
+Dialogue: 0,0:01:07.20,0:01:08.16,Default,,0,0,0,,THEN WHEN I ADD A LIQUID LIKE
+Dialogue: 0,0:01:08.25,0:01:09.72,Default,,0,0,0,,VINEGAR, IT'LL CAUSE A CHEMICAL
+Dialogue: 0,0:01:09.82,0:01:11.23,Default,,0,0,0,,REACTION, MAKING IT ERUPT OUT
+Dialogue: 0,0:01:11.32,0:01:12.60,Default,,0,0,0,,OF THE TOP AND ALL DOWN ITS
+Dialogue: 0,0:01:12.70,0:01:13.66,Default,,0,0,0,,SIDES.
+Dialogue: 0,0:01:13.75,0:01:14.93,Default,,0,0,0,,>> WHOA!
+Dialogue: 0,0:01:15.03,0:01:16.60,Default,,0,0,0,,YOUR SCIENCE PROJECT SOUNDS
+Dialogue: 0,0:01:16.69,0:01:18.22,Default,,0,0,0,,REALLY MESSY.
+Dialogue: 0,0:01:18.32,0:01:22.70,Default,,0,0,0,,I LOVE IT!
+Dialogue: 0,0:01:22.80,0:01:23.98,Default,,0,0,0,,YOU'RE A SHOO-IN TO WIN THE
+Dialogue: 0,0:01:24.08,0:01:24.88,Default,,0,0,0,,SCIENCE FAIR WITH THAT
+Dialogue: 0,0:01:24.97,0:01:26.09,Default,,0,0,0,,EXPLODING TOILET.
+Dialogue: 0,0:01:26.19,0:01:28.14,Default,,0,0,0,,>> I TOLD YOU IT'S NOT A TOILET.
+Dialogue: 0,0:01:28.23,0:01:30.63,Default,,0,0,0,,>> WELL, IT MIGHT AS WELL BE
+Dialogue: 0,0:01:30.73,0:01:32.01,Default,,0,0,0,,BECAUSE ONCE THE JUDGES SEE MY
+Dialogue: 0,0:01:32.10,0:01:33.96,Default,,0,0,0,,SCIENCE PROJECT, YOU CAN FLUSH
+Dialogue: 0,0:01:34.05,0:01:35.81,Default,,0,0,0,,YOUR CHANCES OF WINNING.
+Dialogue: 0,0:01:35.90,0:01:37.15,Default,,0,0,0,,[CHATTERS]
+Dialogue: 0,0:01:37.25,0:01:38.02,Default,,0,0,0,,[SNORTS]
+Dialogue: 0,0:01:38.11,0:01:39.13,Default,,0,0,0,,MY PORTABLE, SELF-CONTAINED
+Dialogue: 0,0:01:39.23,0:01:41.05,Default,,0,0,0,,CRANIUM COOLER USES IONIC
+Dialogue: 0,0:01:41.15,0:01:42.46,Default,,0,0,0,,TECHNOLOGY TO KEEP MY PERSONAL
+Dialogue: 0,0:01:42.55,0:01:44.92,Default,,0,0,0,,AIRSPACE AT A CONSISTENT 38.6
+Dialogue: 0,0:01:45.02,0:01:46.59,Default,,0,0,0,,DEGREES KELVIN, THE PRECISE
+Dialogue: 0,0:01:46.68,0:01:48.02,Default,,0,0,0,,TEMPERATURE MY BRAIN REQUIRES
+Dialogue: 0,0:01:48.12,0:01:50.36,Default,,0,0,0,,FOR OPTIMAL PERFORMANCE.
+Dialogue: 0,0:01:50.45,0:01:51.79,Default,,0,0,0,,FREE FROM CEREBRAL MELTDOWN,
+Dialogue: 0,0:01:51.89,0:01:53.01,Default,,0,0,0,,GENIUSES EVERYWHERE WILL
+Dialogue: 0,0:01:53.10,0:01:54.80,Default,,0,0,0,,REJOICE AND HAVE MORE TIME TO
+Dialogue: 0,0:01:54.89,0:01:57.61,Default,,0,0,0,,DEVOTE TO SCIENCE AND THE ART
+Dialogue: 0,0:01:57.71,0:01:59.85,Default,,0,0,0,,OF CONDESCENSION.
+Dialogue: 0,0:01:59.94,0:02:01.44,Default,,0,0,0,,[CHATTERING]
+Dialogue: 0,0:02:01.54,0:02:03.40,Default,,0,0,0,,>> LIKE I SAID, YOU'RE A
+Dialogue: 0,0:02:03.49,0:02:04.48,Default,,0,0,0,,SHOO-IN WITH THAT EXPLODING
+Dialogue: 0,0:02:04.58,0:02:05.44,Default,,0,0,0,,TOILET.
+Dialogue: 0,0:02:05.54,0:02:06.82,Default,,0,0,0,,>> FOR THE LAST TIME, IT'S NOT
+Dialogue: 0,0:02:06.91,0:02:09.79,Default,,0,0,0,,AN EXPLODING TOILET.
+Dialogue: 0,0:02:14.65,0:02:15.35,Default,,0,0,0,,I GUESS I'LL HAVE TO CARRY THIS
+Dialogue: 0,0:02:15.45,0:02:16.31,Default,,0,0,0,,THING AROUND WITH ME TILL THE
+Dialogue: 0,0:02:16.41,0:02:19.64,Default,,0,0,0,,SCIENCE FAIR.
+Dialogue: 0,0:02:19.73,0:02:20.85,Default,,0,0,0,,JUST GOT TO MAKE A QUICK PIT
+Dialogue: 0,0:02:20.95,0:02:23.54,Default,,0,0,0,,STOP BEFORE CLASS.
+Dialogue: 0,0:02:32.39,0:02:34.63,Default,,0,0,0,,>> AHH!
+Dialogue: 0,0:02:34.73,0:02:36.26,Default,,0,0,0,,OHH!
+Dialogue: 0,0:02:36.36,0:02:39.81,Default,,0,0,0,,NNATURE CALLS.
+Dialogue: 0,0:02:39.90,0:02:41.79,Default,,0,0,0,,>> IT'S TAKEN.
+Dialogue: 0,0:02:41.89,0:02:44.16,Default,,0,0,0,,>> IT'S OCCUPADO.
+Dialogue: 0,0:02:44.25,0:02:45.27,Default,,0,0,0,,>> CAN'T A PRINCIPAL GET SOME
+Dialogue: 0,0:02:45.37,0:02:47.83,Default,,0,0,0,,PRIVACY?
+Dialogue: 0,0:02:47.93,0:02:48.57,Default,,0,0,0,,>> WHERE DO I GO?
+Dialogue: 0,0:02:48.66,0:02:51.83,Default,,0,0,0,,WHERE DO I GO?
+Dialogue: 0,0:02:51.92,0:02:54.77,Default,,0,0,0,,[TOILET FLUSHES]
+Dialogue: 0,0:02:54.87,0:02:56.88,Default,,0,0,0,,>> [WHISTLING]
+Dialogue: 0,0:03:00.62,0:03:01.52,Default,,0,0,0,,JAKE!
+Dialogue: 0,0:03:01.61,0:03:02.19,Default,,0,0,0,,>> HUH?
+Dialogue: 0,0:03:02.28,0:03:02.92,Default,,0,0,0,,>> STOP!
+Dialogue: 0,0:03:03.02,0:03:05.29,Default,,0,0,0,,YOU'LL CAUSE IT TO--
+Dialogue: 0,0:03:05.38,0:03:06.15,Default,,0,0,0,,>> WHOA!
+Dialogue: 0,0:03:06.25,0:03:09.64,Default,,0,0,0,,WHAT AN ERUPTION!
+Dialogue: 0,0:03:09.73,0:03:10.85,Default,,0,0,0,,>> OH, NO!
+Dialogue: 0,0:03:10.95,0:03:13.80,Default,,0,0,0,,MY SCIENCE PROJECT'S IN PIECES!
+Dialogue: 0,0:03:13.89,0:03:15.68,Default,,0,0,0,,>> TOUGH BREAK, AD-DUMB.
+Dialogue: 0,0:03:15.77,0:03:16.70,Default,,0,0,0,,[SNORTS]
+Dialogue: 0,0:03:16.80,0:03:17.92,Default,,0,0,0,,>> GREAT.
+Dialogue: 0,0:03:18.01,0:03:19.26,Default,,0,0,0,,NOW PHINNEAS IS GONNA WIN FOR
+Dialogue: 0,0:03:19.35,0:03:20.56,Default,,0,0,0,,SURE.
+Dialogue: 0,0:03:20.66,0:03:22.71,Default,,0,0,0,,IT'S ALL THANKS TO YOU, JAKE.
+Dialogue: 0,0:03:22.81,0:03:23.64,Default,,0,0,0,,>> MAYBE THERE'S SOMETHING I
+Dialogue: 0,0:03:23.73,0:03:24.34,Default,,0,0,0,,CAN DO.
+Dialogue: 0,0:03:24.44,0:03:25.66,Default,,0,0,0,,>> WHAT CAN YOU POSSIBLY DO TO
+Dialogue: 0,0:03:25.75,0:03:27.22,Default,,0,0,0,,HELP ME WIN THE SCIENCE FAIR?
+Dialogue: 0,0:03:27.31,0:03:29.20,Default,,0,0,0,,>> I HAPPEN TO HAVE A GREAT
+Dialogue: 0,0:03:29.30,0:03:30.90,Default,,0,0,0,,BACKUP SCIENCE PROJECT.
+Dialogue: 0,0:03:30.99,0:03:32.43,Default,,0,0,0,,>> IF IT INVOLVES YOUR BUTT,
+Dialogue: 0,0:03:32.52,0:03:33.19,Default,,0,0,0,,FORGET IT.
+Dialogue: 0,0:03:33.29,0:03:34.28,Default,,0,0,0,,>> ARE YOU SURE?
+Dialogue: 0,0:03:34.38,0:03:34.99,Default,,0,0,0,,>> YES.
+Dialogue: 0,0:03:35.08,0:03:35.85,Default,,0,0,0,,>> DANG.
+Dialogue: 0,0:03:35.94,0:03:37.35,Default,,0,0,0,,WELL, THERE MAY BE ANOTHER WAY.
+Dialogue: 0,0:03:37.45,0:03:38.12,Default,,0,0,0,,WAIT HERE.
+Dialogue: 0,0:03:38.21,0:03:39.11,Default,,0,0,0,,I'LL BE RIGHT BACK.
+Dialogue: 0,0:03:39.20,0:03:40.32,Default,,0,0,0,,SORRY I TOOK SO LONG.
+Dialogue: 0,0:03:40.42,0:03:41.00,Default,,0,0,0,,I HAD TO WAIT FOR THE
+Dialogue: 0,0:03:41.09,0:03:42.05,Default,,0,0,0,,ANESTHESIA TO WEAR OFF.
+Dialogue: 0,0:03:42.15,0:03:43.40,Default,,0,0,0,,>> ANESTHESIA?
+Dialogue: 0,0:03:43.49,0:03:47.87,Default,,0,0,0,,WHY WOULD YOU NEED ANESTHESIA?
+Dialogue: 0,0:03:47.96,0:03:50.36,Default,,0,0,0,,JAKE, WHERE ON EARTH DID YOU
+Dialogue: 0,0:03:50.46,0:03:51.48,Default,,0,0,0,,GET THAT?
+Dialogue: 0,0:03:51.58,0:03:52.67,Default,,0,0,0,,>> DON'T ASK QUESTIONS.
+Dialogue: 0,0:03:52.76,0:03:53.69,Default,,0,0,0,,I KNOW A GUY.
+Dialogue: 0,0:03:53.78,0:03:55.09,Default,,0,0,0,,LET'S LEAVE IT AT THAT.
+Dialogue: 0,0:03:55.19,0:03:56.09,Default,,0,0,0,,>> DOES IT HURT?
+Dialogue: 0,0:03:56.18,0:03:57.01,Default,,0,0,0,,>> LOOK. DO YOU WANT TO WIN THE
+Dialogue: 0,0:03:57.11,0:03:59.19,Default,,0,0,0,,SCIENCE FAIR OR NOT?
+Dialogue: 0,0:03:59.28,0:04:00.62,Default,,0,0,0,,>> SO WHAT'S THAT BIG ROBOT ARM
+Dialogue: 0,0:04:00.72,0:04:01.68,Default,,0,0,0,,STICKING OUT OF THE TOP OF YOUR
+Dialogue: 0,0:04:01.77,0:04:03.21,Default,,0,0,0,,HEAD SUPPOSED TO DO ANYWAY?
+Dialogue: 0,0:04:03.31,0:04:04.85,Default,,0,0,0,,>> WHAT DO YOU MEAN, DO?
+Dialogue: 0,0:04:04.94,0:04:05.77,Default,,0,0,0,,IT'S NOT ENOUGH THAT I HAVE A
+Dialogue: 0,0:04:05.87,0:04:07.44,Default,,0,0,0,,ROBOT ARM STICKING OUT OF MY
+Dialogue: 0,0:04:07.53,0:04:08.27,Default,,0,0,0,,SKULL?
+Dialogue: 0,0:04:08.36,0:04:10.09,Default,,0,0,0,,IT HAS TO DO SOMETHING?
+Dialogue: 0,0:04:10.18,0:04:11.30,Default,,0,0,0,,MAN, YOU AND YOUR QUESTIONS ARE
+Dialogue: 0,0:04:11.40,0:04:13.85,Default,,0,0,0,,MAKING ME HUNGRY.
+Dialogue: 0,0:04:21.34,0:04:21.77,Default,,0,0,0,,MM.
+Dialogue: 0,0:04:26.42,0:04:27.06,Default,,0,0,0,,>> WHOA.
+Dialogue: 0,0:04:27.16,0:04:28.41,Default,,0,0,0,,YOU SAID YOU WERE HUNGRY, AND
+Dialogue: 0,0:04:28.50,0:04:29.52,Default,,0,0,0,,THAT THING GOT YOU BANAS.
+Dialogue: 0,0:04:29.62,0:04:30.71,Default,,0,0,0,,QUICK--THINK OF SOMETHING ELSE
+Dialogue: 0,0:04:30.80,0:04:31.60,Default,,0,0,0,,YOU WANT.
+Dialogue: 0,0:04:31.70,0:04:33.49,Default,,0,0,0,,>> WELL, I DO LIKE TO CHECK MY
+Dialogue: 0,0:04:33.58,0:04:37.03,Default,,0,0,0,,APPEARANCE AFTER A MEAL.
+Dialogue: 0,0:04:44.55,0:04:45.80,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:04:45.89,0:04:48.38,Default,,0,0,0,,THIS THING IS READING MY MIND!
+Dialogue: 0,0:04:48.54,0:04:50.01,Default,,0,0,0,,ISN'T IT AMAZING?
+Dialogue: 0,0:04:50.11,0:04:51.23,Default,,0,0,0,,>> I'M REMINDED OF THE TRAGIC
+Dialogue: 0,0:04:51.32,0:04:52.47,Default,,0,0,0,,CYBORG ANTIHERO IN WILLIAM
+Dialogue: 0,0:04:52.57,0:04:54.68,Default,,0,0,0,,GIBBONS' CLASSIC NOVELLA "CYBER
+Dialogue: 0,0:04:54.78,0:04:55.45,Default,,0,0,0,,SIMIAN."
+Dialogue: 0,0:04:55.54,0:04:56.60,Default,,0,0,0,,ULTIMATELY HIS BODY BECAME A
+Dialogue: 0,0:04:56.70,0:04:57.69,Default,,0,0,0,,DISPOSABLE VESSEL FOR THE
+Dialogue: 0,0:04:57.78,0:05:00.75,Default,,0,0,0,,KNOWLEDGE THAT DESTROYED HIM.
+Dialogue: 0,0:05:00.85,0:05:02.16,Default,,0,0,0,,THE ROBOT ARM COULD BECOME
+Dialogue: 0,0:05:02.26,0:05:03.48,Default,,0,0,0,,SMARTER THAN THE BODY IT'S
+Dialogue: 0,0:05:03.57,0:05:05.14,Default,,0,0,0,,ATTACHED TO, HYPOTHETICALLY
+Dialogue: 0,0:05:05.23,0:05:06.00,Default,,0,0,0,,SPEAKING.
+Dialogue: 0,0:05:06.09,0:05:07.08,Default,,0,0,0,,OF COURSE, IT WOULD HAVE TO BE
+Dialogue: 0,0:05:07.18,0:05:08.75,Default,,0,0,0,,ATTACHED TO A COMPLETE IDIOT.
+Dialogue: 0,0:05:08.84,0:05:11.69,Default,,0,0,0,,>> A LITTLE TO THE LEFT.
+Dialogue: 0,0:05:11.78,0:05:14.05,Default,,0,0,0,,I MEAN MY LEFT, YOU STUPID
+Dialogue: 0,0:05:14.15,0:05:15.01,Default,,0,0,0,,ROBOT ARM!
+Dialogue: 0,0:05:15.11,0:05:16.01,Default,,0,0,0,,MAN, IT IS SO HARD TO GET GOOD
+Dialogue: 0,0:05:16.10,0:05:17.22,Default,,0,0,0,,HELP ATTACHED TO YOUR HEAD
+Dialogue: 0,0:05:17.32,0:05:19.46,Default,,0,0,0,,THESE DAYS.
+Dialogue: 0,0:05:19.55,0:05:23.29,Default,,0,0,0,,YOU'RE GONNA PAY FOR THAT!
+Dialogue: 0,0:05:23.39,0:05:25.18,Default,,0,0,0,,>> BEHOLD TECHNOLOGY IN ALL ITS
+Dialogue: 0,0:05:25.28,0:05:26.11,Default,,0,0,0,,GLORY.
+Dialogue: 0,0:05:26.20,0:05:28.21,Default,,0,0,0,,>> [SCREECHES]
+Dialogue: 0,0:05:34.03,0:05:36.14,Default,,0,0,0,,>> I SEE THE PLANES, BUT WHAT
+Dialogue: 0,0:05:36.24,0:05:40.91,Default,,0,0,0,,ARE YOU USING FOR FUEL?
+Dialogue: 0,0:05:41.00,0:05:41.86,Default,,0,0,0,,[PBBT]
+Dialogue: 0,0:05:47.01,0:05:49.57,Default,,0,0,0,,[COUGHING]
+Dialogue: 0,0:05:49.67,0:05:50.60,Default,,0,0,0,,>> YEE-HA!
+Dialogue: 0,0:05:50.69,0:05:55.01,Default,,0,0,0,,YEE-HA!
+Dialogue: 0,0:05:55.10,0:05:56.11,Default,,0,0,0,,>> HMM.
+Dialogue: 0,0:06:00.28,0:06:01.72,Default,,0,0,0,,SOLARIFIC.
+Dialogue: 0,0:06:06.03,0:06:06.99,Default,,0,0,0,,>> BREAK OUT THE SAUCE!
+Dialogue: 0,0:06:07.09,0:06:08.95,Default,,0,0,0,,I SMELL BARBECUE!
+Dialogue: 0,0:06:09.04,0:06:10.16,Default,,0,0,0,,OH, THAT'S ME.
+Dialogue: 0,0:06:10.25,0:06:13.61,Default,,0,0,0,,OW!
+Dialogue: 0,0:06:13.71,0:06:14.96,Default,,0,0,0,,>> SO WHAT DOES YOUR SCIENCE
+Dialogue: 0,0:06:15.05,0:06:16.62,Default,,0,0,0,,PROJECT DO, MR. LYON?
+Dialogue: 0,0:06:16.71,0:06:17.83,Default,,0,0,0,,>> SHOW HIM, JAKE.
+Dialogue: 0,0:06:17.93,0:06:19.15,Default,,0,0,0,,>> LOVE TO.
+Dialogue: 0,0:06:19.24,0:06:22.12,Default,,0,0,0,,ROBOT ARM, I THIRST.
+Dialogue: 0,0:06:26.21,0:06:27.01,Default,,0,0,0,,>> JAKE.
+Dialogue: 0,0:06:27.10,0:06:27.90,Default,,0,0,0,,>> I DIDN'T TELL IT TO STEAL
+Dialogue: 0,0:06:28.00,0:06:29.58,Default,,0,0,0,,HIS WALLET.
+Dialogue: 0,0:06:45.87,0:06:50.54,Default,,0,0,0,,THANK YOU.
+Dialogue: 0,0:06:50.63,0:06:53.86,Default,,0,0,0,,HEY, I DIDN'T ASK FOR DIET!
+Dialogue: 0,0:06:53.95,0:06:55.07,Default,,0,0,0,,>> SORRY ABOUT THAT, MR.
+Dialogue: 0,0:06:55.17,0:06:55.91,Default,,0,0,0,,MANDRILL.
+Dialogue: 0,0:06:56.00,0:06:57.63,Default,,0,0,0,,>> NO WORRIES, FELLAS.
+Dialogue: 0,0:06:57.73,0:06:59.52,Default,,0,0,0,,I DIDN'T REALLY NEED THAT BUCK,
+Dialogue: 0,0:06:59.61,0:07:00.73,Default,,0,0,0,,WHAT WITH MY FAT MIDDLE SCHOOL
+Dialogue: 0,0:07:00.83,0:07:01.98,Default,,0,0,0,,GUIDANCE COUNSELOR'S SALARY AND
+Dialogue: 0,0:07:02.07,0:07:02.87,Default,,0,0,0,,ALL.
+Dialogue: 0,0:07:02.97,0:07:06.10,Default,,0,0,0,,CHECK YOU LATER.
+Dialogue: 0,0:07:06.20,0:07:09.05,Default,,0,0,0,,>> BAD ROBOT ARM.
+Dialogue: 0,0:07:09.14,0:07:10.07,Default,,0,0,0,,>> HEE HEE HEE!
+Dialogue: 0,0:07:10.16,0:07:10.99,Default,,0,0,0,,>> JAKE.
+Dialogue: 0,0:07:11.09,0:07:12.53,Default,,0,0,0,,>> HEY, I DIDN'T DO IT.
+Dialogue: 0,0:07:12.62,0:07:13.71,Default,,0,0,0,,THIS THING HAS A MIND OF ITS
+Dialogue: 0,0:07:13.81,0:07:15.41,Default,,0,0,0,,OWN.
+Dialogue: 0,0:07:15.50,0:07:19.18,Default,,0,0,0,,>> HERE'S A TOWEL, LYON.
+Dialogue: 0,0:07:19.27,0:07:20.74,Default,,0,0,0,,AFTER YOU DRY OFF, YOU CAN
+Dialogue: 0,0:07:20.84,0:07:22.38,Default,,0,0,0,,THROW IT IN.
+Dialogue: 0,0:07:22.47,0:07:24.01,Default,,0,0,0,,[CHATTERING]
+Dialogue: 0,0:07:24.10,0:07:24.77,Default,,0,0,0,,[SNORTS]
+Dialogue: 0,0:07:24.87,0:07:25.96,Default,,0,0,0,,>> ROBOT ARM, LISTEN AND LISTEN
+Dialogue: 0,0:07:26.05,0:07:26.79,Default,,0,0,0,,GOOD.
+Dialogue: 0,0:07:26.88,0:07:28.89,Default,,0,0,0,,GO GET ME A SODA, THIS TIME
+Dialogue: 0,0:07:28.99,0:07:32.73,Default,,0,0,0,,WITH SUGAR AND LOTS OF IT.
+Dialogue: 0,0:07:38.01,0:07:39.42,Default,,0,0,0,,>> JAKE, I SAID STOP MESSING
+Dialogue: 0,0:07:39.51,0:07:40.66,Default,,0,0,0,,AROUND WITH THAT THING.
+Dialogue: 0,0:07:40.76,0:07:42.42,Default,,0,0,0,,>> MESSING AROUND?
+Dialogue: 0,0:07:42.51,0:07:43.85,Default,,0,0,0,,YOU THINK I'D TELL MY ROBOT ARM
+Dialogue: 0,0:07:43.95,0:07:45.17,Default,,0,0,0,,TO SMEAR THIS LIPSTICK ALL OVER
+Dialogue: 0,0:07:45.26,0:07:46.60,Default,,0,0,0,,MY FACE?
+Dialogue: 0,0:07:46.70,0:07:47.56,Default,,0,0,0,,CAN'T YOU SEE HOW THIS COLOR
+Dialogue: 0,0:07:47.66,0:07:48.78,Default,,0,0,0,,CLASHES WITH MY FUR?
+Dialogue: 0,0:07:48.88,0:07:51.73,Default,,0,0,0,,ADAM, YOUR SCIENCE PROJECT IS
+Dialogue: 0,0:07:51.82,0:07:54.28,Default,,0,0,0,,RUING MY LIFE!
+Dialogue: 0,0:07:54.37,0:07:55.17,Default,,0,0,0,,>> WHY DON'T WE JUST SWITCH IT
+Dialogue: 0,0:07:55.27,0:07:56.04,Default,,0,0,0,,OFF?
+Dialogue: 0,0:07:56.13,0:07:58.78,Default,,0,0,0,,>> HEY, GOOD IDEA.
+Dialogue: 0,0:07:58.88,0:07:59.97,Default,,0,0,0,,OH, YEAH.
+Dialogue: 0,0:08:00.06,0:08:00.67,Default,,0,0,0,,THAT'S WHAT HAPPENED WHEN I
+Dialogue: 0,0:08:00.77,0:08:01.67,Default,,0,0,0,,TRIED THAT, TOO.
+Dialogue: 0,0:08:01.76,0:08:02.72,Default,,0,0,0,,UH-OH.
+Dialogue: 0,0:08:02.81,0:08:06.12,Default,,0,0,0,,I THINK WE MADE IT MAD.
+Dialogue: 0,0:08:11.41,0:08:13.30,Default,,0,0,0,,ADAM, IF I DEVELOP LOWER BACK
+Dialogue: 0,0:08:13.39,0:08:15.15,Default,,0,0,0,,PROBLEMS, IT'S ON YOUR HEAD.
+Dialogue: 0,0:08:15.25,0:08:16.47,Default,,0,0,0,,WAIT. IT'S ACTUALLY ON MY HEAD.
+Dialogue: 0,0:08:16.56,0:08:18.58,Default,,0,0,0,,WELL, MY POINT IS, IT'S ALL
+Dialogue: 0,0:08:18.67,0:08:19.95,Default,,0,0,0,,YOUR FAULT.
+Dialogue: 0,0:08:20.04,0:08:21.29,Default,,0,0,0,,YIKES!
+Dialogue: 0,0:08:21.39,0:08:22.97,Default,,0,0,0,,[SCREAMING]
+Dialogue: 0,0:08:30.66,0:08:31.91,Default,,0,0,0,,>> IT WAS INEVITABLE.
+Dialogue: 0,0:08:32.00,0:08:33.18,Default,,0,0,0,,THE SERVANT HAS BECOME THE
+Dialogue: 0,0:08:33.28,0:08:34.46,Default,,0,0,0,,MASTER, JUST THE WAY IT PLAYED
+Dialogue: 0,0:08:34.56,0:08:35.78,Default,,0,0,0,,OUT IN "CYBER SIMIAN."
+Dialogue: 0,0:08:35.87,0:08:37.12,Default,,0,0,0,,>> SO WHAT'S NEXT?
+Dialogue: 0,0:08:37.21,0:08:38.39,Default,,0,0,0,,>> MOST LIKELY THE MECHANICAL
+Dialogue: 0,0:08:38.55,0:08:39.41,Default,,0,0,0,,BEAST WILL SEARCH FOR A
+Dialogue: 0,0:08:39.51,0:08:41.27,Default,,0,0,0,,SUPERIOR HOST.
+Dialogue: 0,0:08:41.37,0:08:42.46,Default,,0,0,0,,>> OH, FINE.
+Dialogue: 0,0:08:42.55,0:08:44.34,Default,,0,0,0,,IF I'M SUCH A POOR HOST,
+Dialogue: 0,0:08:44.44,0:08:45.85,Default,,0,0,0,,CONSIDER YOURSELF UNINVITED TO
+Dialogue: 0,0:08:45.94,0:08:47.03,Default,,0,0,0,,MY NEXT TEA PARTY.
+Dialogue: 0,0:08:47.12,0:08:48.34,Default,,0,0,0,,YIPE!
+Dialogue: 0,0:08:48.43,0:08:49.87,Default,,0,0,0,,>> THAT AD-DUMB IS SUCH A LITTLE
+Dialogue: 0,0:08:49.97,0:08:50.83,Default,,0,0,0,,SHOWOFF.
+Dialogue: 0,0:08:50.93,0:08:52.62,Default,,0,0,0,,HE THINKS HE'S SO COOL WITH HIS
+Dialogue: 0,0:08:52.72,0:08:55.66,Default,,0,0,0,,BIG, SCARY ROBOT-ARM MONSTER.
+Dialogue: 0,0:08:55.75,0:08:57.93,Default,,0,0,0,,WE'LL SEE HOW COOL HE IS WHEN I
+Dialogue: 0,0:08:58.02,0:08:59.75,Default,,0,0,0,,DESTROY IT.
+Dialogue: 0,0:08:59.84,0:09:01.42,Default,,0,0,0,,[SCREAMING]
+Dialogue: 0,0:09:09.43,0:09:10.81,Default,,0,0,0,,>> I SUSPECT THAT SPINY
+Dialogue: 0,0:09:10.91,0:09:12.16,Default,,0,0,0,,PROTUBERANCE WILL BORE DEEP
+Dialogue: 0,0:09:12.25,0:09:13.37,Default,,0,0,0,,INTO THE BRAIN OF THE SMARTEST
+Dialogue: 0,0:09:13.46,0:09:14.58,Default,,0,0,0,,ONE IT CAN FIND.
+Dialogue: 0,0:09:14.68,0:09:16.06,Default,,0,0,0,,>> WELL, I'M OUT OF THE RUNNING.
+Dialogue: 0,0:09:16.15,0:09:17.37,Default,,0,0,0,,>> I, FOR ONE, THINK WINDSOR'S
+Dialogue: 0,0:09:17.46,0:09:19.33,Default,,0,0,0,,PRETTY SMART.
+Dialogue: 0,0:09:25.87,0:09:26.70,Default,,0,0,0,,>> I'M SURE YOU'RE GLAD YOU'RE
+Dialogue: 0,0:09:26.79,0:09:28.64,Default,,0,0,0,,HERE, ADAM, BECAUSE YOU'RE SO
+Dialogue: 0,0:09:28.74,0:09:30.02,Default,,0,0,0,,SMART.
+Dialogue: 0,0:09:30.12,0:09:32.20,Default,,0,0,0,,>> I'M NOT THAT SMART.
+Dialogue: 0,0:09:32.29,0:09:33.57,Default,,0,0,0,,I THINK CHOCOLATE MILK COMES
+Dialogue: 0,0:09:33.67,0:09:35.05,Default,,0,0,0,,FROM A BROWN COW.
+Dialogue: 0,0:09:35.14,0:09:37.28,Default,,0,0,0,,>> UH, WELL, I LOOK FORWARD TO
+Dialogue: 0,0:09:37.37,0:09:38.30,Default,,0,0,0,,THE EASTER BUNNY COMING EVERY
+Dialogue: 0,0:09:38.40,0:09:39.26,Default,,0,0,0,,CHRISTMAS.
+Dialogue: 0,0:09:39.36,0:09:41.22,Default,,0,0,0,,>> DON'T LOOK AT ME.
+Dialogue: 0,0:09:41.31,0:09:42.62,Default,,0,0,0,,I THINK PROFESSIONAL WRESTLING
+Dialogue: 0,0:09:42.71,0:09:43.61,Default,,0,0,0,,IS REAL.
+Dialogue: 0,0:09:43.70,0:09:45.01,Default,,0,0,0,,>> I CAN'T EVEN SPELL "REAL."
+Dialogue: 0,0:09:45.11,0:09:47.54,Default,,0,0,0,,>> IT'S R-E-A-L.
+Dialogue: 0,0:09:47.64,0:09:48.44,Default,,0,0,0,,DURN IT!
+Dialogue: 0,0:09:48.53,0:09:49.20,Default,,0,0,0,,>> THAT'S WHAT YOU GET FOR
+Dialogue: 0,0:09:49.30,0:09:52.88,Default,,0,0,0,,BEING SUCH A SMARTY PANTS.
+Dialogue: 0,0:09:52.97,0:09:54.44,Default,,0,0,0,,>> SERIOUSLY, MR. ROBOT ARM, MY
+Dialogue: 0,0:09:54.54,0:09:55.76,Default,,0,0,0,,PANTS AREN'T SMART.
+Dialogue: 0,0:09:55.85,0:09:57.67,Default,,0,0,0,,I MEAN, I'M NOT SMART.
+Dialogue: 0,0:09:57.77,0:09:59.02,Default,,0,0,0,,HONEST, MR. ROBOT ARM.
+Dialogue: 0,0:09:59.11,0:09:59.78,Default,,0,0,0,,I'M NOT THE SMARTEST GUY IN
+Dialogue: 0,0:09:59.88,0:10:00.87,Default,,0,0,0,,HERE.
+Dialogue: 0,0:10:00.97,0:10:02.86,Default,,0,0,0,,>> SO TRUE, AD-DUMB.
+Dialogue: 0,0:10:02.95,0:10:04.01,Default,,0,0,0,,MY LASER CANNON WILL TURN YOUR
+Dialogue: 0,0:10:04.10,0:10:05.51,Default,,0,0,0,,PROJECT TO PARTICULATE MATTER
+Dialogue: 0,0:10:05.60,0:10:08.99,Default,,0,0,0,,IN, OH, LESS THAN 3.875 SECONDS.
+Dialogue: 0,0:10:09.09,0:10:10.27,Default,,0,0,0,,>> WOW, PHINNEAS.
+Dialogue: 0,0:10:10.37,0:10:12.10,Default,,0,0,0,,THAT'S REALLY SMART OF YOU.
+Dialogue: 0,0:10:12.19,0:10:14.20,Default,,0,0,0,,YOU'RE REALLY, REALLY SMART,
+Dialogue: 0,0:10:14.30,0:10:18.18,Default,,0,0,0,,THE SMARTEST GUY IN SCHOOL.
+Dialogue: 0,0:10:28.94,0:10:30.25,Default,,0,0,0,,>> FIRST PLACE GOES TO PHINNEAS
+Dialogue: 0,0:10:30.35,0:10:31.34,Default,,0,0,0,,PORPOISE.
+Dialogue: 0,0:10:31.43,0:10:32.33,Default,,0,0,0,,>> HA!
+Dialogue: 0,0:10:32.42,0:10:33.95,Default,,0,0,0,,I TOLD YOU SUCKAS I'D WIN THE
+Dialogue: 0,0:10:34.05,0:10:35.23,Default,,0,0,0,,SCIENCE FAIR.
+Dialogue: 0,0:10:35.33,0:10:36.87,Default,,0,0,0,,>> YEP. YOU SURE ARE SMART,
+Dialogue: 0,0:10:36.96,0:10:37.89,Default,,0,0,0,,PHINNEAS.
+Dialogue: 0,0:10:37.99,0:10:39.94,Default,,0,0,0,,>> YES, INDEED.
+Dialogue: 0,0:10:40.03,0:10:41.56,Default,,0,0,0,,>> I'M GLAD TO HEAR YOU GUYS
+Dialogue: 0,0:10:41.66,0:10:43.16,Default,,0,0,0,,FINALLY ADMIT IT.
+Dialogue: 0,0:10:43.26,0:10:44.19,Default,,0,0,0,,NOW IF I COULD ONLY GET MY
+Dialogue: 0,0:10:44.28,0:10:45.18,Default,,0,0,0,,TROPHY.
+Dialogue: 0,0:10:45.27,0:10:47.83,Default,,0,0,0,,HEY, HAND IT OVER!
+Dialogue: 0,0:10:47.93,0:10:49.40,Default,,0,0,0,,IT'S MINE!
+Dialogue: 0,0:10:49.49,0:10:50.64,Default,,0,0,0,,>> WELL, I'M GLAD EVERYTHING
+Dialogue: 0,0:10:50.74,0:10:52.05,Default,,0,0,0,,WORKED OUT, ALTHOUGH I KEEP
+Dialogue: 0,0:10:52.15,0:10:53.27,Default,,0,0,0,,THINKING THERE'S SOMETHING
+Dialogue: 0,0:10:53.36,0:10:54.42,Default,,0,0,0,,MISSING.
+Dialogue: 0,0:10:54.51,0:10:55.09,Default,,0,0,0,,HMM.
+Dialogue: 0,0:10:55.18,0:10:55.85,Default,,0,0,0,,OH, YEAH!
+Dialogue: 0,0:10:55.95,0:11:00.23,Default,,0,0,0,,MY HAT.
+Dialogue: 0,0:11:00.33,0:11:02.15,Default,,0,0,0,,[EASY LISTENING MUSIC PLAYING]
+Dialogue: 0,0:11:02.25,0:11:04.07,Default,,0,0,0,,[WHISTLING]
+Dialogue: 0,0:11:04.17,0:11:08.34,Default,,0,0,0,,[TOOLS WHIRRING AND CLANGING]
+Dialogue: 0,0:11:09.92,0:11:11.74,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:11:11.84,0:11:13.66,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:11:13.76,0:11:15.58,Default,,0,0,0,,CAPTIONED BY THE NATIONAL
+Dialogue: 0,0:11:15.68,0:11:17.50,Default,,0,0,0,,CAPTIONING INSTITUTE
+Dialogue: 0,0:11:17.59,0:11:20.32,Default,,0,0,0,,--www.ncicap.org--]
+Dialogue: 0,0:11:24.28,0:11:25.78,Default,,0,0,0,,>> ♪ DA DA DA DA ♪
+Dialogue: 0,0:11:25.87,0:11:26.83,Default,,0,0,0,,>> ♪ DA DA DA DA ♪
